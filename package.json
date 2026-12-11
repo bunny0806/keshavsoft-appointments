@@ -1,0 +1,24 @@
+{
+  "name": "keshavsoft-appointments",
+  "version": "1.0.0",
+  "description": "Appointment registration and notification system built on KeshavSoft libraries (kschema, json-to-tag, dom-primitive-bindings, ws-primitive-bindings).",
+  "author": "Bhavesh Chandra Kampa",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "test": "node --test test/*.test.js"
+  },
+  "engines": {
+    "node": ">=20.10"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "@keshavsoft/json-to-tag": "1.13.1",
+    "@keshavsoft/kschema": "1.18.1",
+    "dom-primitive-bindings": "1.9.1",
+    "ws": "8.23.2",
+    "ws-primitive-bindings": "github:keshavsoft/ws-primitive-bindings#1fde741aa49a66f0380f89b2930132b013048e3b"
+  }
+}

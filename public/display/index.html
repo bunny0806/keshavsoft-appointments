@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Now Serving</title>
+    <link rel="stylesheet" href="/shared/style.css">
+    <script type="importmap">
+    {
+        "imports": {
+            "@keshavsoft/json-to-tag": "/vendor/@keshavsoft/json-to-tag/src/index.js",
+            "json-traversal": "/vendor/json-traversal/src/index.js",
+            "dom-primitive-bindings": "/vendor/dom-primitive-bindings/src/index.js",
+            "ws-primitive-bindings": "/vendor/ws-primitive-bindings/src/index.js"
+        }
+    }
+    </script>
+    <script type="module" src="./app.js"></script>
+</head>
+<body class="display">
+    <div id="display-app">
+        <header class="topbar">
+            <h1 id="screen-title">Now Serving</h1>
+            <span id="conn" class="conn">connecting</span>
+        </header>
+
+        <main>
+            <section id="current" class="now-serving" aria-live="assertive"></section>
+            <aside class="side">
+                <div class="panel">
+                    <h2>Next in line</h2>
+                    <ul id="queue" class="queue"></ul>
+                </div>
+                <div class="panel">
+                    <h2>Recently completed</h2>
+                    <ul id="done" class="queue"></ul>
+                </div>
+            </aside>
+        </main>
+
+        <!-- Browsers only allow sound after a click, so the screen asks once. -->
+        <div id="sound-gate" class="sound-gate">
+            <div style="text-align:center">
+                <button type="button" class="primary" data-action="enableSound">Enable sound</button>
+                <p><button type="button" data-action="muteSound">Continue without sound</button></p>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

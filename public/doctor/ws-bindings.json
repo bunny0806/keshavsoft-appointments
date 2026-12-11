@@ -1,0 +1,3 @@
+[
+    { "event": "message", "type": "state", "action": "onState" }
+]
