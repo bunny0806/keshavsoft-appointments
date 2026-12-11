@@ -1,0 +1,4 @@
+node_modules/
+data/tables/*.json
+!data/tables/.gitkeep
+.DS_Store
